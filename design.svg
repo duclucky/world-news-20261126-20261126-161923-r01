@@ -1,0 +1,177 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024" role="img" aria-labelledby="title summary">
+  <title id="title">World in Brief — 26 November 2026</title>
+  <desc id="summary">The UN forecasts no growth in seaborne trade in 2026. South Korea raises its key rate to 3.25%. A Thanksgiving storm floods parts of the Jersey Shore. Provisional UK net migration falls to 77,000 in the year to June. Russia's Progress 97 cargo ship docks at the International Space Station.</desc>
+  <defs>
+    <style>
+      .display { font-family: Georgia, "Times New Roman", serif; font-weight: 700 }
+      .sans { font-family: Arial, Helvetica, sans-serif }
+      .kicker { font-size: 18px; font-weight: 700; letter-spacing: 1.7px }
+      .headline { font-size: 42px; letter-spacing: -1.5px }
+      .detail { font-size: 25px; fill: #293d35 }
+    </style>
+    <pattern id="sea-grid" width="25" height="25" patternUnits="userSpaceOnUse">
+      <path d="M25 0H0V25" fill="none" stroke="#538578" stroke-width="1" opacity=".32"/>
+    </pattern>
+    <pattern id="hatch" width="7" height="7" patternUnits="userSpaceOnUse">
+      <path d="M-2 7L7-2M5 9L9 5" fill="none" stroke="#0e3430" stroke-width="1" opacity=".3"/>
+    </pattern>
+    <pattern id="solar" width="12" height="9" patternUnits="userSpaceOnUse">
+      <path d="M0 0H12M0 0V9" fill="none" stroke="#e4f0dd" stroke-width="1.7"/>
+    </pattern>
+    <clipPath id="hero-window"><path d="M513 157H988V491H513Z"/></clipPath>
+    <g id="cargo">
+      <path d="M0 6L12 0H54L42 6Z" fill="currentColor"/>
+      <path d="M42 6L54 0V26L42 33Z" fill="#0e3430" opacity=".23"/>
+      <path d="M0 6H42V33H0Z" fill="currentColor"/>
+      <path d="M0 6H42V33H0Z" fill="url(#hatch)"/>
+      <path d="M0 6L12 0H54V26L42 33H0ZM0 6H42L54 0M42 6V33" fill="none" stroke="#153832" stroke-width="1.3" stroke-linejoin="round"/>
+    </g>
+    <g id="window">
+      <path d="M0 0H11V16H0Z" fill="#bad3ca"/>
+      <path d="M5.5 0V16M0 8H11" stroke="#243f3c" stroke-width="1.4"/>
+    </g>
+  </defs>
+
+  <rect width="1024" height="1024" fill="#f4ecdd"/>
+  <path d="M36 37H988" stroke="#17332d" stroke-width="3"/>
+  <rect x="36" y="37" width="74" height="6" fill="#cb512f"/>
+  <g fill="#172f29">
+    <text class="display" x="33" y="115" font-size="77" letter-spacing="-3.8">World in Brief</text>
+    <path d="M592 62V122" stroke="#9fa99a" stroke-width="1.5"/>
+    <text class="sans kicker" x="618" y="72">THURSDAY · WORLD NEWS</text>
+    <text class="sans" x="617" y="118" font-size="32" font-weight="800" letter-spacing=".6">26 NOVEMBER 2026</text>
+  </g>
+
+  <!-- Lead: a schematic maritime scene, not a map of actual routes. -->
+  <rect x="36" y="157" width="952" height="334" fill="#0e3430"/>
+  <g clip-path="url(#hero-window)" aria-hidden="true">
+    <path d="M513 157H988V491H513Z" fill="#1a4e47"/>
+    <path d="M513 157H988V491H513Z" fill="url(#sea-grid)"/>
+    <circle cx="793" cy="313" r="129" fill="#215e54" stroke="#6e9a82" stroke-width="1.5"/>
+    <ellipse cx="793" cy="313" rx="69" ry="129" fill="none" stroke="#82aa90" opacity=".6"/>
+    <path d="M664 313H922M793 184V442M684 247Q793 290 902 247M684 379Q793 336 902 379" stroke="#82aa90" stroke-width="1.4" fill="none" opacity=".6"/>
+    <path d="M744 195L720 218 725 237 712 253 732 265 743 284 769 279 777 262 797 257 820 245 835 248 844 226 861 207 822 190 778 185Z
+             M742 284L730 307 745 337 773 352 774 378 794 412 812 400 823 360 847 330 833 307 813 301 797 289 770 294Z
+             M870 277L899 274 913 287 915 317 894 326 876 311Z" fill="#85a87c" opacity=".59"/>
+    <path d="M827 260C946 222 967 378 860 420C774 453 663 420 648 331C643 298 655 272 673 252" fill="none" stroke="#ffce85" stroke-width="2.4" stroke-dasharray="7 7" opacity=".87"/>
+    <circle cx="827" cy="260" r="5" fill="#ffd293"/>
+    <circle cx="673" cy="252" r="5" fill="#ffd293"/>
+    <path d="M519 422C604 401 650 452 730 440S876 415 988 433M517 439C586 423 652 474 732 455S897 435 989 449M524 458C592 445 658 491 741 472S916 450 990 469" fill="none" stroke="#87b5a4" stroke-width="2" opacity=".59"/>
+    <path d="M552 397L604 373H915L962 346 931 406 874 431H610L577 422Z" fill="#082925" opacity=".54"/>
+    <path d="M549 377L611 354H920L965 334 931 393 870 417H615L585 410Z" fill="#e4794f" stroke="#0c2f29" stroke-width="3" stroke-linejoin="round"/>
+    <path d="M549 377L585 410 615 417H870L931 393 947 365 869 394H616L581 387Z" fill="#9c3d2e"/>
+    <path d="M561 379L616 397H870L931 375 956 346" fill="none" stroke="#f8bc87" stroke-width="3"/>
+    <path d="M577 365L596 355V311H644V365ZM596 311L609 300H656L644 311ZM644 311L656 300V355L644 365Z" fill="#f2dcb3" stroke="#153832" stroke-width="2"/>
+    <path d="M601 320H640V339H601Z" fill="#254e45"/>
+    <path d="M611 320V339M621 320V339M631 320V339" stroke="#a8cbad" stroke-width="2"/>
+    <path d="M614 301V280M606 286H627" stroke="#f2dcb3" stroke-width="3"/>
+    <path d="M572 364L627 381H870L922 354H649Z" fill="#efbd84" stroke="#153832" stroke-width="2"/>
+    <g transform="translate(643 340)">
+      <use href="#cargo" color="#d98959"/>
+      <use href="#cargo" x="44" color="#e4bb71"/>
+      <use href="#cargo" x="88" color="#83b5a4"/>
+      <use href="#cargo" x="132" color="#dd825c"/>
+      <use href="#cargo" x="176" color="#e4bb71"/>
+      <use href="#cargo" x="220" color="#83b5a4"/>
+      <use href="#cargo" x="26" y="-28" color="#83b5a4"/>
+      <use href="#cargo" x="70" y="-28" color="#d98959"/>
+      <use href="#cargo" x="114" y="-28" color="#e4bb71"/>
+      <use href="#cargo" x="158" y="-28" color="#83b5a4"/>
+      <use href="#cargo" x="202" y="-28" color="#d98959"/>
+      <use href="#cargo" x="96" y="-56" color="#e4bb71"/>
+      <use href="#cargo" x="140" y="-56" color="#d98959"/>
+    </g>
+    <path d="M547 409Q572 415 588 432M589 438Q553 428 536 431M928 411Q945 406 965 407" fill="none" stroke="#c8dbc2" stroke-width="2.5" stroke-linecap="round"/>
+  </g>
+  <g fill="#fff1d6">
+    <text class="sans kicker" x="62" y="199" fill="#f8bd78">01 / GLOBAL TRADE</text>
+    <text class="display" x="59" y="268" font-size="59" letter-spacing="-2.2">UN sees no growth</text>
+    <text class="display" x="59" y="331" font-size="59" letter-spacing="-2.2">in seaborne trade</text>
+    <text class="sans" x="63" y="386" font-size="28">2026 forecast: 0% volume growth.</text>
+    <text class="sans" x="63" y="421" font-size="28">Down from 1.9% in 2025.</text>
+    <path d="M63 455H119" stroke="#f8bd78" stroke-width="3"/>
+    <text class="sans" x="129" y="461" font-size="16" font-weight="700" letter-spacing="1.6">UN TRADE AND DEVELOPMENT</text>
+  </g>
+  <text class="sans" x="958" y="470" text-anchor="end" font-size="17" font-weight="700" letter-spacing="1" fill="#fff1d6">DISRUPTIONS LENGTHEN ROUTES</text>
+
+  <!-- Four briefs: shared editorial grid and independent spot illustrations. -->
+  <g transform="translate(36 513)" fill="#172f29">
+    <rect width="464" height="221" fill="#e2e9d8"/>
+    <path d="M0 0H464" stroke="#466959" stroke-width="3"/>
+    <g aria-hidden="true" transform="translate(311 28)">
+      <circle cx="65" cy="72" r="65" fill="#ccdcca"/>
+      <path d="M1 130H132" stroke="#829d87" stroke-width="1.5"/>
+      <path d="M16 114H42V130H16ZM53 86H79V130H53ZM90 51H116V130H90Z" fill="#699284"/>
+      <path d="M17 112L43 101 64 73 80 77 111 36" fill="none" stroke="#194b3d" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M93 40L112 34 114 53" fill="none" stroke="#194b3d" stroke-width="5" stroke-linecap="round"/>
+      <circle cx="103" cy="90" r="16" fill="#f0c078" stroke="#194b3d" stroke-width="2"/>
+      <path d="M97 86L99 95 103 88 107 95 110 86M95 89H112" fill="none" stroke="#194b3d" stroke-width="1.7" stroke-linecap="round"/>
+    </g>
+    <text class="sans kicker" x="20" y="33">02 / SOUTH KOREA</text>
+    <text class="display headline" x="19" y="88">Key rate rises</text>
+    <text class="display headline" x="19" y="134">to 3.25%</text>
+    <text class="sans detail" x="20" y="177">Up from 3.00%.</text>
+    <text class="sans detail" x="20" y="205">Bank of Korea</text>
+  </g>
+  <g transform="translate(524 513)" fill="#172f29">
+    <rect width="464" height="221" fill="#f3dfc2"/>
+    <path d="M0 0H464" stroke="#aa5639" stroke-width="3"/>
+    <g aria-hidden="true" transform="translate(310 35)">
+      <circle cx="68" cy="66" r="66" fill="#edc895"/>
+      <path d="M15 88H50V57H15ZM58 88H96V50H58ZM101 88H123V66H101Z" fill="#b86243" stroke="#543a32" stroke-width="2"/>
+      <path d="M11 59L32 41 54 59M55 53L76 33 99 53M98 67L111 54 126 67" fill="#633d35" stroke="#633d35" stroke-width="3" stroke-linejoin="round"/>
+      <use href="#window" x="26" y="64"/>
+      <use href="#window" x="69" y="58"/>
+      <path d="M4 87Q15 79 27 87T51 87T75 87T99 87T123 87L135 91V117Q124 123 112 117T88 117T64 117T40 117T16 117L4 113Z" fill="#598d89"/>
+      <path d="M4 93Q15 85 27 93T51 93T75 93T99 93T123 93M10 106Q22 99 34 106T58 106T82 106T106 106T130 106" fill="none" stroke="#daeee0" stroke-width="2.5" stroke-linecap="round"/>
+      <path d="M17 29L33 18M44 26L58 16M80 18L95 8M105 33L122 21M128 55L140 46" stroke="#825d49" stroke-width="2.6" stroke-linecap="round"/>
+    </g>
+    <text class="sans kicker" x="20" y="33">03 / UNITED STATES</text>
+    <text class="display headline" x="19" y="88">Storm floods</text>
+    <text class="display headline" x="19" y="134">Jersey Shore</text>
+    <text class="sans detail" x="20" y="177">Thanksgiving flooding hits</text>
+    <text class="sans detail" x="20" y="205">Cape May and Manasquan.</text>
+  </g>
+  <g transform="translate(36 754)" fill="#172f29">
+    <rect width="464" height="221" fill="#efe1d3"/>
+    <path d="M0 0H464" stroke="#875b49" stroke-width="3"/>
+    <g aria-hidden="true" transform="translate(321 30)">
+      <circle cx="59" cy="71" r="62" fill="#e5cdb9"/>
+      <path d="M24 132V29H88V132M32 132V38H79V132" stroke="#705046" stroke-width="3" fill="none"/>
+      <path d="M42 67L31 77 42 87M31 77H70M80 96L92 106 80 116M92 106H53" fill="none" stroke="#75493c" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M50 45H98V76H50Z" fill="#345a50" stroke="#25423c" stroke-width="2" transform="rotate(11 74 60)"/>
+      <circle cx="73" cy="60" r="8" stroke="#d5e1b7" stroke-width="1.3" fill="none"/>
+      <path d="M65 60H81M73 52Q68 60 73 68Q78 60 73 52Z" stroke="#d5e1b7" fill="none"/>
+    </g>
+    <text class="sans kicker" x="20" y="33">04 / UNITED KINGDOM</text>
+    <text class="display headline" x="19" y="88">Net migration</text>
+    <text class="display headline" x="19" y="134">falls to 77,000</text>
+    <text class="sans detail" x="20" y="177">Provisional · year to June 2026</text>
+    <text class="sans detail" x="20" y="205">vs. 204,000 a year earlier.</text>
+  </g>
+  <g transform="translate(524 754)" fill="#172f29">
+    <rect width="464" height="221" fill="#dce9e5"/>
+    <path d="M0 0H464" stroke="#4a706c" stroke-width="3"/>
+    <g aria-hidden="true" transform="translate(306 19)">
+      <circle cx="75" cy="78" r="65" fill="#244d4b"/>
+      <path d="M24 117C56 96 100 94 130 112A65 65 0 0 1 24 117Z" fill="#659c88"/>
+      <path d="M19 117Q69 90 130 109M30 126Q77 103 121 121" fill="none" stroke="#b9d4b8" stroke-width="2"/>
+      <path d="M43 43H51M47 39V47M103 53H113M108 48V58M114 30H120M117 27V33M67 29H73M70 26V32" fill="none" stroke="#f7d7a2" stroke-width="1.8" stroke-linecap="round"/>
+      <g transform="rotate(-21 73 81)">
+        <path d="M11 78H131" stroke="#e3e3c0" stroke-width="5"/>
+        <path d="M12 57H43V101H12ZM103 57H134V101H103Z" fill="#6b9ba5" stroke="#e3e3c0" stroke-width="2"/>
+        <path d="M12 57H43V101H12ZM103 57H134V101H103Z" fill="url(#solar)"/>
+        <path d="M46 74L55 67H91L100 75V86L91 94H55L46 87Z" fill="#f5ddae" stroke="#183d37" stroke-width="2"/>
+        <path d="M64 67V94M84 67V94M74 94V106" fill="none" stroke="#527467" stroke-width="2"/>
+        <path d="M63 108H88V124L81 131H69L63 124Z" fill="#e9a36c" stroke="#183d37" stroke-width="2"/>
+        <path d="M66 114H84M66 119H84" stroke="#82452d" stroke-width="1.4"/>
+      </g>
+    </g>
+    <text class="sans kicker" x="20" y="33">05 / SPACE STATION</text>
+    <text class="display headline" x="19" y="88">Progress 97</text>
+    <text class="display headline" x="19" y="134">docks at ISS</text>
+    <text class="sans detail" x="20" y="177">Russian cargo craft brings</text>
+    <text class="sans detail" x="20" y="205">food, fuel and supplies.</text>
+  </g>
+  <path d="M36 995H988" stroke="#17332d" stroke-width="2"/>
+</svg>
